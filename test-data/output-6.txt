@@ -1,0 +1,4 @@
+SUCCESS
+SUCCESS
+SUCCESS
+FAIL # egy raketa se maradt, FAIL-el kell visszaternie

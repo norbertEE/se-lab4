@@ -1,0 +1,5 @@
+# Ha az elso tarolobol lottunk elobb, de a masodikban nincs raketa akkor megint az elsobol kell lonie 
+GT4500,2,0,0,0
+TORPEDO,SINGLE
+TORPEDO,SINGLE
+TORPEDO,SINGLE

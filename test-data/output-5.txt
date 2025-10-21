@@ -1,0 +1,2 @@
+SUCCESS
+SUCCESS # egy meghibasodasa eseten meg sikerrel ter vissza ha a masikbol tudott loni

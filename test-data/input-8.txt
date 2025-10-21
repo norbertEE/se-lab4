@@ -1,0 +1,3 @@
+# Ha teljesen uresek a raketa tarolok, sikertelen legyen az osszes kilovesenek parancsa
+GT4500,0,0,0,0
+TORPEDO,ALL
