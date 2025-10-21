@@ -1,2 +1,2 @@
 SUCCESS
-FAIL
+FAIL # mivel egybol meghibasodott az elso loves a masodikat ami nem tud meghibasodni nem probalja meg

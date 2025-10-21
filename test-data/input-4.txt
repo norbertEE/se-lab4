@@ -1,2 +1,3 @@
+# Ha a kilőtt rakéta meghibásodott a hajó nem próbálja a másikat kilőni
 GT4500,1,1,1,0
 TORPEDO,SINGLE

@@ -1,2 +1,3 @@
+# Egyszerre mind a két tárolóból próbál kilőni
 GT4500,1,1,1,0
 TORPEDO,ALL

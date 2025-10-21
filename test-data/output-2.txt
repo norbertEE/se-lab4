@@ -1,3 +1,3 @@
 SUCCESS
-FAIL
-SUCCESS
+FAIL # mivel az elso mindig meghibasodik FAIL-el kell visszaternie
+SUCCESS # a masodik sose hibasodik meg, csak akkor ter vissza SUCCESS-el ha abbol lo
